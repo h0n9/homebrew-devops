@@ -5,23 +5,23 @@ class OhMyGraph < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/h0n9/oh-my-graph/releases/download/v0.14.0/oh-my-graph_darwin_arm64.tar.gz"
-      sha256 "d8ae8e6ad3fa7a8b5308b0d6b90f8cbcc818bf7ab30c1b5c95142d7f7fae4222" # darwin_arm64
+      url "https://github.com/h0n9/oh-my-graph/releases/download/v0.23.0/oh-my-graph_darwin_arm64.tar.gz"
+      sha256 "c82ef41d85d58766368c39d94c891c0e9d5949de1341784d8314682881378afa" # darwin_arm64
     end
     on_intel do
-      url "https://github.com/h0n9/oh-my-graph/releases/download/v0.14.0/oh-my-graph_darwin_amd64.tar.gz"
-      sha256 "04a816a5dc13ee91376285ef82640a42778fe0e004f09a0660567f64c88452eb" # darwin_amd64
+      url "https://github.com/h0n9/oh-my-graph/releases/download/v0.23.0/oh-my-graph_darwin_amd64.tar.gz"
+      sha256 "cc391e9c5121b419b57979d7f5fdf3b599c3c5cb9c3783d6d5e6ffb9b549f618" # darwin_amd64
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/h0n9/oh-my-graph/releases/download/v0.14.0/oh-my-graph_linux_arm64.tar.gz"
-      sha256 "15cfa959422825d6c830b4109e61acfe46ef874dc6bacc3034e7c341f786b884" # linux_arm64
+      url "https://github.com/h0n9/oh-my-graph/releases/download/v0.23.0/oh-my-graph_linux_arm64.tar.gz"
+      sha256 "a3f722b991197fe79263b9f2e1389c3fdaeb4922de9cfe6af7b1d1ff3e8edbdd" # linux_arm64
     end
     on_intel do
-      url "https://github.com/h0n9/oh-my-graph/releases/download/v0.14.0/oh-my-graph_linux_amd64.tar.gz"
-      sha256 "192b991ab96c01efecd3f0995146110ba4dcf55f7f4437f6b41db43d2fc2b36a" # linux_amd64
+      url "https://github.com/h0n9/oh-my-graph/releases/download/v0.23.0/oh-my-graph_linux_amd64.tar.gz"
+      sha256 "68e538537bf8620d58bb0a4664a511eb7e2d3cf903cf7e30d84bcd3d31ccce97" # linux_amd64
     end
   end
 
